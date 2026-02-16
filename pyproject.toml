@@ -1,0 +1,16 @@
+[project]
+name = "w21d1-feature-engineering-inclass"
+version = "0.1.0"
+description = "Feature Engineering"
+readme = "README.md"
+requires-python = ">=3.12.0"
+
+dependencies = [
+    "numpy>=1.21.0",
+    "pandas>=1.4.0",
+    "scikit-learn>=1.0.0",
+    "pyarrow>=10.0.0",
+    "pyyaml>=6.0",
+    "matplotlib>=3.5.0",
+    "notebook==7.5.3",
+]
